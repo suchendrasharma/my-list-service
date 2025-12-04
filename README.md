@@ -1,4 +1,4 @@
-# 🎬 Streaming Service Backend (NestJS + MongoDB)
+# Listing Service Backend (NestJS + Redis + MongoDB)
 
 [![NestJS]](https://nestjs.com/)
 [![Node.js]](https://nodejs.org/)
@@ -10,14 +10,14 @@
 
 ---
 
-## 🚀 Overview
+## Overview
 
 This project implements the backend foundation of a streaming platform.  
 The key implemented feature for now is **“My List”** — where users can save their favourite movies and TV shows.
 
 ---
 
-## 🧩 Tech Stack
+## Tech Stack
 
 | Category | Technology |
 |-----------|-------------|
@@ -28,33 +28,6 @@ The key implemented feature for now is **“My List”** — where users can sav
 | Config & Env | @nestjs/config + Joi |
 | Error Handling | Centralized Exception Filter |
 | Middleware | Custom Auth Middleware |
-| Testing | Jest + Supertest (optional) |
-
----
-
-## 🗂️ Project Structure
-
-src/
-│
-├── controllers/
-│ └── my-list.controller/
-│ ├── my-list.controller.ts
-│ ├── my-list.service.ts
-│ └── my-list.module.ts
-│
-├── shared/
-│ ├── clients/ -> DB / external clients
-│ ├── dtos/ -> DTOs for request validation
-│ ├── errors/ -> Centralized exception filters
-│ ├── middleware/ -> Auth / logging middleware
-│ ├── modules/config.shared/ -> Config & env setup
-│ ├── schemas/ -> Mongoose schemas (User, Movie, MyList)
-│ └── services/ -> Shared logic & base services
-│
-├── app.module.ts
-└── main.ts
-
-
 ---
 
 ## ⚙️ Setup Instructions
